@@ -30,6 +30,18 @@ Build a custom landing page that introduces your project. See [](xref:guide/webs
 
 Offer downloadable assets (PDFs, data files, etc.) from your site. See [](xref:guide/website-downloads).
 
+### Disable downloads for a page
+
+Set `downloads` to an empty list in a page's frontmatter to remove the download panel for that page:
+
+```yaml
+---
+downloads: []
+---
+```
+
+An explicit `downloads` list overrides the default source-file download. This page-level setting does not change the download configuration of other pages.
+
 ## SEO and social cards
 
 Configure Open Graph metadata, social preview cards, and SEO-friendly markup. See [](xref:guide/seo-and-social).
